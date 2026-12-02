@@ -60,15 +60,9 @@ hi CursorLine cterm=NONE ctermbg=234 ctermfg=NONE guibg=NONE guifg=NONE
 hi Comment cterm=italic ctermfg=238 gui=italic guibg=NONE guifg=#43444d
 hi Comment cterm=italic ctermfg=238 gui=italic guibg=#43444d guifg=#0a0b04
 hi Conceal ctermbg=233 ctermfg=240 guibg=#0a0b04 guifg=#575861
-" hi Constant ctermfg=60 guifg=#aabbc5
-" hi Constant ctermfg=60 guifg=#506385
-" hi Constant ctermfg=60 guifg=#00dd9a
 " hi Constant ctermfg=60 guifg=#c58fff
 hi Constant ctermfg=60 guifg=#7aaeee
-hi Constant ctermfg=60 guifg=#13a8bc
 hi Constant ctermfg=60 guifg=#ff46a2
-" hi Constant ctermfg=60 guifg=#ffdb01
-" hi Constant ctermfg=60 guifg=#ffc813
 hi Cursor ctermbg=103 ctermfg=245 guibg=#7c829d guifg=#868690
 " hi Cursor ctermbg=103 ctermfg=245 guibg=#0a0b04 guifg=#00a86b
 " hi CursorLineNr cterm=NONE ctermbg=234 ctermfg=245 guibg=#e2e4ed guifg=#16161c
@@ -114,14 +108,13 @@ hi SpellLocal ctermbg=NONE ctermfg=NONE gui=undercurl guifg=NONE guisp=#d3d5de
 hi SpellRare ctermbg=NONE ctermfg=NONE gui=undercurl guifg=NONE guisp=#7c829d
 " hi Statement ctermfg=60 cterm=bold gui=NONE guifg=#7c829d
 hi Statement ctermfg=60 cterm=bold gui=NONE guifg=#AEBAFE
+" hi Statement ctermfg=60 cterm=bold gui=NONE guifg=#ef9f27
 " hi Statement ctermfg=60 cterm=bold gui=NONE guifg=#536470
 hi StatusLine cterm=reverse ctermbg=233 ctermfg=240 gui=reverse guibg=#0a0b04 guifg=#575861 term=reverse
 hi StatusLineTerm cterm=reverse ctermbg=233 ctermfg=240 gui=reverse guibg=#0a0b04 guifg=#575861 term=reverse
 hi StatusLineNC cterm=reverse ctermbg=233 ctermfg=238 gui=reverse guibg=#0a0b04 guifg=#43444d term=reverse
 hi StatusLineTermNC cterm=reverse ctermbg=233 ctermfg=238 gui=reverse guibg=#0a0b04 guifg=#43444d term=reverse
 hi StorageClass ctermfg=60 guifg=#626983
-" hi String ctermfg=253 guifg=#7aaeee
-" hi String ctermfg=253 guifg=#13a9bc
 hi String ctermfg=253 guifg=#d591ff
 hi Structure ctermfg=60 guifg=#626983
 hi TabLine cterm=NONE ctermbg=233 ctermfg=240 gui=NONE guibg=#0a0b04 guifg=#575861
@@ -131,10 +124,9 @@ hi TermCursorNC ctermbg=240 ctermfg=245 guibg=#575861 guifg=#868690
 hi Title ctermfg=103 gui=NONE guifg=#7c829d
 " hi Todo ctermbg=234 ctermfg=145 guibg=#1c1d22 guifg=#ffdb01 gui=bold 
 hi Todo ctermbg=234 ctermfg=145 guibg=#633806 guifg=#EF9F27 gui=bold 
-" hi Type ctermfg=103 cterm=NONE gui=NONE guifg=#526470
 " hi Type ctermfg=103 cterm=NONE gui=NONE guifg=#F2F340
-" hi Type ctermfg=103 cterm=NONE gui=NONE guifg=#ffdb01
-hi Type ctermfg=103 cterm=NONE gui=NONE guifg=#aebafe
+" hi Type ctermfg=103 cterm=NONE gui=NONE guifg=#aebafe
+hi Type ctermfg=103 cterm=NONE gui=NONE guifg=#ef9f27
 hi Underlined cterm=underline ctermfg=255 gui=underline guifg=#e2e4ed term=underline
 hi VertSplit cterm=NONE ctermbg=233 ctermfg=233 gui=NONE guibg=#0a0b04 guifg=#111216
 hi Visual ctermbg=235 ctermfg=NONE guibg=#1f1f24 guifg=NONE
